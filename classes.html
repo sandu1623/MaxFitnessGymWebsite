@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>FitnessPoint | All Classes</title>
+    <!-- Remix Icons -->
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@4.3.0/fonts/remixicon.css" rel="stylesheet"/>
+    <!-- Reuse Existing Styles -->
+    <link rel="stylesheet" href="Styles.css" />
+</head>
+<body>
+
+    <!-- NAV BAR -->
+    <nav style="position: sticky; top: 0; z-index: 100;">
+        <div class="nav__header"></div>
+        <div class="nav__btns" style="display: flex;">
+            <button class="btn" onclick="window.location.href='index.html'">
+                <i class="ri-arrow-left-line"></i> Back 
+            </button>
+        </div>
+    </nav>
+
+    <!-- Content Container -->
+    <div class="section__container" style="padding-top: 2rem;">
+        <h2 class="section__header" style="text-align: center; margin-bottom: 3rem;">Explore Our Classes</h2>
+
+        <!-- 1. BEGINNER SECTION -->
+        <div id="beginner" class="class-detail-card">
+            <h3 class="class-title">Beginner Programs</h3>
+            
+            <div class="class-img-grid">
+                <img src="images/class11.jpg" alt="Beginner 1" onerror="this.src='https://via.placeholder.com/300x200/000/fff?text=Gym+Image+1'">
+                <img src="images/class1.jpg" alt="Beginner 2" onerror="this.src='https://via.placeholder.com/300x200/000/fff?text=Gym+Image+2'">
+                <img src="images/class111.jpg" alt="Beginner 3" onerror="this.src='https://via.placeholder.com/300x200/000/fff?text=Gym+Image+3'">
+            </div>
+
+            <div class="class-info">
+                <p class="class-desc">
+                    Start your fitness journey with confidence. This beginner fitness program is designed for 
+                    people who are new to the gym or starting their fitness journey. It focuses on basic exercises 
+                    that improve strength, flexibility, and overall health.
+                </p> <!-- FIXED: Closed P Tag -->
+                
+                <div class="class-actions">
+                    <div class="rating">
+                        <i class="ri-star-fill"></i><i class="ri-star-fill"></i><i class="ri-star-fill"></i><i class="ri-star-fill"></i><i class="ri-star-half-fill"></i>
+                        <span>(4.5)</span>
+                    </div>
+                    <div class="user-interactions">
+                        <i class="ri-heart-3-line action-icon like-btn" title="Like"></i>
+                        <i class="ri-bookmark-line action-icon save-btn" title="Save"></i>
+                    </div>
+                    <button class="btn join-class-btn">Join Class</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- 2. MUSCLE BUILDING SECTION -->
+        <div id="muscle" class="class-detail-card">
+            <h3 class="class-title">Muscle Building (Hypertrophy)</h3>
+            <div class="class-img-grid">
+                <img src="images/class2.jpg" onerror="this.src='https://via.placeholder.com/300x200/000/fff?text=Muscle+1'">
+                <img src="images/class22.jpg" onerror="this.src='https://via.placeholder.com/300x200/000/fff?text=Muscle+2'">
+                <img src="images/class222.jpg" onerror="this.src='https://via.placeholder.com/300x200/000/fff?text=Muscle+3'">
+            </div>
+            <div class="class-info">
+                <p class="class-desc">
+                    This program focuses on increasing muscle size and shape. It uses controlled exercises with moderate weights and repeated movements to help muscles grow stronger and more defined over time.
+                </p>
+                <div class="class-actions">
+                    <div class="rating">
+                        <i class="ri-star-fill"></i><i class="ri-star-fill"></i><i class="ri-star-fill"></i><i class="ri-star-fill"></i><i class="ri-star-fill"></i>
+                        <span>(5.0)</span>
+                    </div>
+                    <div class="user-interactions">
+                        <i class="ri-heart-3-line action-icon like-btn"></i>
+                        <i class="ri-bookmark-line action-icon save-btn"></i>
+                    </div>
+                    <button class="btn join-class-btn">Join Class</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- 3. STRENGTH TRAINING -->
+        <div id="strength" class="class-detail-card">
+            <h3 class="class-title">Strength Training</h3>
+            <div class="class-img-grid">
+                <img src="images/class3.jpg" onerror="this.src='https://via.placeholder.com/300x200/000/fff?text=Strength+1'">
+                <img src="images/class333.jpg" onerror="this.src='https://via.placeholder.com/300x200/000/fff?text=Strength+2'">
+                <img src="images/class33.jpg" onerror="this.src='https://via.placeholder.com/300x200/000/fff?text=Strength+3'">
+            </div>
+            <div class="class-info">
+                <p class="class-desc">
+                    This program is designed to improve overall strength. It focuses on lifting heavier weights with fewer repetitions to build strong muscles and bones.
+                </p>
+                <div class="class-actions">
+                    <div class="rating">
+                        <i class="ri-star-fill"></i><i class="ri-star-fill"></i><i class="ri-star-fill"></i><i class="ri-star-fill"></i><i class="ri-star-line"></i>
+                        <span>(4.0)</span>
+                    </div>
+                    <div class="user-interactions">
+                        <i class="ri-heart-3-line action-icon like-btn"></i>
+                        <i class="ri-bookmark-line action-icon save-btn"></i>
+                    </div>
+                    <button class="btn join-class-btn">Join Class</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- 4. WEIGHT LOSS -->
+        <div id="weightloss" class="class-detail-card">
+            <h3 class="class-title">Weight Loss / Fat Burning</h3>
+            <div class="class-img-grid">
+                <img src="images/class4.jpg" onerror="this.src='https://via.placeholder.com/300x200/000/fff?text=Cardio+1'">
+                <img src="images/class444.jpg" onerror="this.src='https://via.placeholder.com/300x200/000/fff?text=Cardio+2'">
+                <img src="images/class44.jpg" onerror="this.src='https://via.placeholder.com/300x200/000/fff?text=Cardio+3'">
+            </div>
+            <div class="class-info">
+                <p class="class-desc">
+                    This program helps reduce body fat and improve fitness. It combines cardio exercises and light strength training to burn calories.
+                </p> <!-- FIXED: Closed P Tag -->
+                <div class="class-actions">
+                    <div class="rating">
+                        <i class="ri-star-fill"></i><i class="ri-star-fill"></i><i class="ri-star-fill"></i><i class="ri-star-fill"></i><i class="ri-star-half-fill"></i>
+                        <span>(4.8)</span>
+                    </div>
+                    <div class="user-interactions">
+                        <i class="ri-heart-3-line action-icon like-btn"></i>
+                        <i class="ri-bookmark-line action-icon save-btn"></i>
+                    </div>
+                    <button class="btn join-class-btn">Join Class</button>
+                </div>
+            </div>
+        </div>
+
+        <div style="height: 100px;"></div>
+    </div>
+
+    <!-- Toast Notification -->
+    <div id="toast" class="toast">Action Successful!</div>
+
+    <!-- EMAILJS SDK -->
+    <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+    <script type="text/javascript">
+       (function(){
+          // YOUR PUBLIC KEY from Screenshot/Code
+          emailjs.init("YzkVVhHLBc_3TJPFJ");
+       })();
+    </script>
+
+    <!-- JS for this page -->
+    <script type="module" src="classes.js"></script>
+    
+</body>
+</html>

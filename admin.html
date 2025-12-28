@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+   <meta charset="UTF-8">
+   <title>Admin Panel</title>
+   <link rel="stylesheet" href="Styles.css">
+</head>
+<body>
+
+   <nav style="background:#333; padding:1rem; display:flex; justify-content:space-between; align-items:center;">
+       <h2 style="color:white;">ADMIN PANEL</h2>
+       <button id="logoutBtn" class="btn" style="background:crimson;">Logout</button>
+   </nav>
+
+   <div class="section__container" style="text-align:center; margin-top:50px;">
+       <h1 style="color: #42c8c9;">ADMIN DASHBOARD</h1>
+       <p>Welcome back, <span id="adminName">Admin</span></p>
+       <br>
+       <button class="btn">Manage Users</button>
+       <button class="btn">Manage Classes</button>
+   </div>
+
+   <script type="module">
+       import { auth, signOut, onAuthStateChanged, db, doc, getDoc } from './firebase-config.js';
+
+       onAuthStateChanged(auth, async (user) => {
+           if (user) {
+               // Verify if this user is actually an admin
+               const docRef = doc(db, "users", user.uid);
+               const docSnap = await getDoc(docRef);
+               if (docSnap.exists() && docSnap.data().user_type === 'admin') {
+                   document.getElementById('adminName').innerText = docSnap.data().name;
+               } else {
+                   alert("Access Denied: You are not an Admin");
+                   signOut(auth);
+                   window.location.href = "login.html";
+               }
+           } else {
+               window.location.href = "login.html";
+           }
+       });
+
+       document.getElementById('logoutBtn').addEventListener('click', () => {
+           signOut(auth).then(() => {
+               window.location.href = "login.html";
+           });
+       });
+   </script>
+</body>
+</html>
